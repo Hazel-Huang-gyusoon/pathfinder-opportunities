@@ -1,0 +1,55 @@
+name: Extract data from HTML
+
+on:
+  push:
+    paths:
+      - '.github/workflows/extract-data.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract DATA and PLATFORMS
+        run: |
+          python3 - <<'PY'
+          import re, json
+          from datetime import datetime, timezone
+          h = open('国际机会地图.html', encoding='utf-8').read()
+          m = re.search(r'const DATA = (\[.*?\]);\s*\n\s*const PLATFORMS = (\[.*?\]);', h, re.S)
+          if not m:
+              raise SystemExit('DATA/PLATFORMS not found')
+          data = json.loads(m.group(1))
+          plats = json.loads(m.group(2))
+          payload = {
+              'schema': 1,
+              'name': 'Pathfinder 国际机会地图',
+              'description': f'{len(data)} 条机会 + {len(plats)} 个官方平台入口；含费用、年龄、周期、签证、资助与申请路径。',
+              'generated_at': datetime.now(timezone.utc).isoformat(),
+              'counts': {
+                  'opportunities': len(data),
+                  'platforms': len(plats),
+                  'camps': sum(1 for x in data if x.get('c') == 'camp'),
+              },
+              'opportunities': data,
+              'platforms': plats,
+          }
+          json.dump(payload, open('data.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          print(len(data), len(plats))
+          PY
+      - name: Commit if changed
+        run: |
+          git config user.name "pathfinder-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "data: rebuild data.json from HTML [skip ci]"
+          git pull --rebase origin main
+          git push
