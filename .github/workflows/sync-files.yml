@@ -18,7 +18,7 @@ jobs:
         run: |
           curl -L --fail --retry 3 --retry-delay 2 --retry-all-errors --max-time 60 "https://aka.doubaocdn.com/s/ZplYv6C3Ls" -o update_from_github.py
           curl -L --fail --retry 3 --retry-delay 2 --retry-all-errors --max-time 60 "https://aka.doubaocdn.com/s/L6dj3VayyR" -o README.md
-          curl -L --fail --retry 3 --retry-delay 2 --retry-all-errors --max-time 180 "https://aka.doubaocdn.com/s/cwmzdGHwYi" -o 国际机会地图.html.gz
+          curl -L --fail --retry 3 --retry-delay 2 --retry-all-errors --max-time 180 "https://aka.doubaocdn.com/s/xepZmL8e2j" -o 国际机会地图.html.gz
           gunzip -f 国际机会地图.html.gz
       - name: Commit if changed
         run: |
