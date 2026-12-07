@@ -13,8 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download data.json
-        run: curl -L --fail --max-time 60 "https://aka.doubaocdn.com/s/DN3u2onVVn" -o data.json
+      - name: Download data.json.gz
+        run: curl -L --fail --retry 3 --retry-delay 2 --retry-all-errors --max-time 180 "https://aka.doubaocdn.com/s/kssvvz0Oew" -o data.json.gz && gunzip -f data.json.gz
       - name: Normalize metadata
         run: |
           python3 - <<'PY'
