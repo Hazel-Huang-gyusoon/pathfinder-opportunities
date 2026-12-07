@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "name": "Pathfinder 国际机会地图",
- "description": "474 条精选机会 + 109 个官方平台入口；含费用、年龄、周期、签证、资助与申请路径。",
+ "description": "463 条精选机会 + 109 个官方平台入口；含费用、年龄、周期、签证、资助与申请路径。",
  "generated_at": "2026-12-07T08:47:28.753266+00:00",
  "counts": {
-  "opportunities": 474,
+  "opportunities": 463,
   "platforms": 109,
-  "camps": 310
+  "camps": 299
  },
  "opportunities": [
   {
@@ -16873,60 +16873,6 @@
    "source": "uni_mannheim_summer_directory"
   },
   {
-   "id": "sch_6152ae9925",
-   "n": "Sogang University, Seoul · International Summer Program",
-   "e": "International Summer Program",
-   "c": "camp",
-   "s": "intl",
-   "loc": "韩国",
-   "org": "Sogang University, Seoul",
-   "w": [
-    2,
-    4
-   ],
-   "cost": null,
-   "inc": 0,
-   "fund": "unknown",
-   "fundNote": "目录未统一列费用/资助；以项目页为准",
-   "age": [
-    18,
-    99
-   ],
-   "g": "?",
-   "lang": "英语（以官网为准）",
-   "visa": "视项目/国籍而定",
-   "camp": 1,
-   "dl": "以官网为准",
-   "dlm": 0,
-   "time": "2027 档期，以官网为准",
-   "val": 3,
-   "diff": 3,
-   "out": "夏校课程/学分（以官网为准）",
-   "url": "https://summer.sogang.ac.kr/",
-   "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
-   "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
-   "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
-   "verify": "大学官网目录（曼海姆国际处，2026-12 抓取）",
-   "tags": [
-    "夏校",
-    "大学",
-    "目录",
-    "韩国"
-   ],
-   "steps": [
-    "打开项目官网核对 2027 档期/费用/资格",
-    "按官网要求提交申请",
-    "确认录取后安排签证、住宿与保险"
-   ],
-   "docs": [
-    "成绩单/在读证明",
-    "语言成绩（如需）",
-    "护照",
-    "个人陈述/推荐信（部分）"
-   ],
-   "source": "uni_mannheim_summer_directory"
-  },
-  {
    "id": "sch_edecbf6c49",
    "n": "Sung Kyun Kwan University (SKKU), Seoul · International Summer Semester",
    "e": "International Summer Semester",
@@ -17497,60 +17443,6 @@
    "diff": 3,
    "out": "夏校课程/学分（以官网为准）",
    "url": "https://oia.ndhu.edu.tw/p/412-1027-21568.php?Lang=en",
-   "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
-   "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
-   "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
-   "verify": "大学官网目录（曼海姆国际处，2026-12 抓取）",
-   "tags": [
-    "夏校",
-    "大学",
-    "目录",
-    "中国台湾"
-   ],
-   "steps": [
-    "打开项目官网核对 2027 档期/费用/资格",
-    "按官网要求提交申请",
-    "确认录取后安排签证、住宿与保险"
-   ],
-   "docs": [
-    "成绩单/在读证明",
-    "语言成绩（如需）",
-    "护照",
-    "个人陈述/推荐信（部分）"
-   ],
-   "source": "uni_mannheim_summer_directory"
-  },
-  {
-   "id": "sch_c491a67435",
-   "n": "National Taiwan University, Taipei · NTU+ Academy Programs",
-   "e": "NTU+ Academy Programs",
-   "c": "camp",
-   "s": "intl",
-   "loc": "中国台湾",
-   "org": "National Taiwan University, Taipei",
-   "w": [
-    2,
-    4
-   ],
-   "cost": null,
-   "inc": 0,
-   "fund": "unknown",
-   "fundNote": "目录未统一列费用/资助；以项目页为准",
-   "age": [
-    18,
-    99
-   ],
-   "g": "?",
-   "lang": "英语（以官网为准）",
-   "visa": "视项目/国籍而定",
-   "camp": 1,
-   "dl": "以官网为准",
-   "dlm": 0,
-   "time": "2027 档期，以官网为准",
-   "val": 3,
-   "diff": 3,
-   "out": "夏校课程/学分（以官网为准）",
-   "url": "https://oia.ntu.edu.tw/short-term-programs/programs",
    "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
    "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
    "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
@@ -18955,60 +18847,6 @@
    "diff": 3,
    "out": "夏校课程/学分（以官网为准）",
    "url": "https://summerschools.univ-angers.fr/en/index.html",
-   "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
-   "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
-   "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
-   "verify": "大学官网目录（曼海姆国际处，2026-12 抓取）",
-   "tags": [
-    "夏校",
-    "大学",
-    "目录",
-    "法国"
-   ],
-   "steps": [
-    "打开项目官网核对 2027 档期/费用/资格",
-    "按官网要求提交申请",
-    "确认录取后安排签证、住宿与保险"
-   ],
-   "docs": [
-    "成绩单/在读证明",
-    "语言成绩（如需）",
-    "护照",
-    "个人陈述/推荐信（部分）"
-   ],
-   "source": "uni_mannheim_summer_directory"
-  },
-  {
-   "id": "sch_130497df67",
-   "n": "Université d' Angers · Summer School 2026, hosted by Esthua INNTO, National Institute of Tourism, University of Angers",
-   "e": "Summer School 2026, hosted by Esthua INNTO, National Institute of Tourism, University of Angers",
-   "c": "camp",
-   "s": "intl",
-   "loc": "法国",
-   "org": "Université d' Angers",
-   "w": [
-    2,
-    4
-   ],
-   "cost": null,
-   "inc": 0,
-   "fund": "unknown",
-   "fundNote": "目录未统一列费用/资助；以项目页为准",
-   "age": [
-    18,
-    99
-   ],
-   "g": "?",
-   "lang": "英语（以官网为准）",
-   "visa": "视项目/国籍而定",
-   "camp": 1,
-   "dl": "以官网为准",
-   "dlm": 0,
-   "time": "2027 档期，以官网为准",
-   "val": 3,
-   "diff": 3,
-   "out": "夏校课程/学分（以官网为准）",
-   "url": "https://www.univ-angers.fr/fr/acces-directs/facultes-et-instituts/ufr-esthua-tourisme-et-culture/actualites/actus-2026/summer-school.html",
    "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
    "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
    "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
@@ -21139,60 +20977,6 @@
    "source": "uni_mannheim_summer_directory"
   },
   {
-   "id": "sch_604b43c653",
-   "n": "Università degli Studi di Palermo · Migration Summer School",
-   "e": "Migration Summer School",
-   "c": "camp",
-   "s": "intl",
-   "loc": "意大利",
-   "org": "Università degli Studi di Palermo",
-   "w": [
-    2,
-    4
-   ],
-   "cost": null,
-   "inc": 0,
-   "fund": "unknown",
-   "fundNote": "目录未统一列费用/资助；以项目页为准",
-   "age": [
-    18,
-    99
-   ],
-   "g": "?",
-   "lang": "英语（以官网为准）",
-   "visa": "视项目/国籍而定",
-   "camp": 1,
-   "dl": "以官网为准",
-   "dlm": 0,
-   "time": "2027 档期，以官网为准",
-   "val": 3,
-   "diff": 3,
-   "out": "夏校课程/学分（以官网为准）",
-   "url": "http://www.migrationsummerschool.com/",
-   "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
-   "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
-   "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
-   "verify": "大学官网目录（曼海姆国际处，2026-12 抓取）",
-   "tags": [
-    "夏校",
-    "大学",
-    "目录",
-    "意大利"
-   ],
-   "steps": [
-    "打开项目官网核对 2027 档期/费用/资格",
-    "按官网要求提交申请",
-    "确认录取后安排签证、住宿与保险"
-   ],
-   "docs": [
-    "成绩单/在读证明",
-    "语言成绩（如需）",
-    "护照",
-    "个人陈述/推荐信（部分）"
-   ],
-   "source": "uni_mannheim_summer_directory"
-  },
-  {
    "id": "sch_db9ed8c8f3",
    "n": "Università degli Studi di Pisa · Summer and Winter Schools",
    "e": "Summer and Winter Schools",
@@ -21571,60 +21355,6 @@
    "source": "uni_mannheim_summer_directory"
   },
   {
-   "id": "sch_0388cb7302",
-   "n": "Vytautas Magnus University, Kaunas · Baltic Summer University",
-   "e": "Baltic Summer University",
-   "c": "camp",
-   "s": "online",
-   "loc": "立陶宛",
-   "org": "Vytautas Magnus University, Kaunas",
-   "w": [
-    2,
-    4
-   ],
-   "cost": null,
-   "inc": 0,
-   "fund": "unknown",
-   "fundNote": "目录未统一列费用/资助；以项目页为准",
-   "age": [
-    18,
-    99
-   ],
-   "g": "?",
-   "lang": "英语（以官网为准）",
-   "visa": "视项目/国籍而定",
-   "camp": 1,
-   "dl": "以官网为准",
-   "dlm": 0,
-   "time": "2027 档期，以官网为准",
-   "val": 3,
-   "diff": 3,
-   "out": "夏校课程/学分（以官网为准）",
-   "url": "http://balticsummeruniversity.com",
-   "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
-   "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
-   "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
-   "verify": "大学官网目录（曼海姆国际处，2026-12 抓取）",
-   "tags": [
-    "夏校",
-    "大学",
-    "目录",
-    "立陶宛"
-   ],
-   "steps": [
-    "打开项目官网核对 2027 档期/费用/资格",
-    "按官网要求提交申请",
-    "确认录取后安排签证、住宿与保险"
-   ],
-   "docs": [
-    "成绩单/在读证明",
-    "语言成绩（如需）",
-    "护照",
-    "个人陈述/推荐信（部分）"
-   ],
-   "source": "uni_mannheim_summer_directory"
-  },
-  {
    "id": "sch_dae66ddccc",
    "n": "Klaipeda University · Lithuanian Language and Culture Summer Academy",
    "e": "Lithuanian Language and Culture Summer Academy",
@@ -21817,60 +21547,6 @@
    "diff": 3,
    "out": "夏校课程/学分（以官网为准）",
    "url": "https://www.rug.nl/education/summer-winter-schools/",
-   "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
-   "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
-   "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
-   "verify": "大学官网目录（曼海姆国际处，2026-12 抓取）",
-   "tags": [
-    "夏校",
-    "大学",
-    "目录",
-    "荷兰"
-   ],
-   "steps": [
-    "打开项目官网核对 2027 档期/费用/资格",
-    "按官网要求提交申请",
-    "确认录取后安排签证、住宿与保险"
-   ],
-   "docs": [
-    "成绩单/在读证明",
-    "语言成绩（如需）",
-    "护照",
-    "个人陈述/推荐信（部分）"
-   ],
-   "source": "uni_mannheim_summer_directory"
-  },
-  {
-   "id": "sch_3bb4f96862",
-   "n": "Maastricht University · Summer and Winter Schools",
-   "e": "Summer and Winter Schools",
-   "c": "camp",
-   "s": "intl",
-   "loc": "荷兰",
-   "org": "Maastricht University",
-   "w": [
-    2,
-    4
-   ],
-   "cost": null,
-   "inc": 0,
-   "fund": "unknown",
-   "fundNote": "目录未统一列费用/资助；以项目页为准",
-   "age": [
-    18,
-    99
-   ],
-   "g": "?",
-   "lang": "英语（以官网为准）",
-   "visa": "视项目/国籍而定",
-   "camp": 1,
-   "dl": "以官网为准",
-   "dlm": 0,
-   "time": "2027 档期，以官网为准",
-   "val": 3,
-   "diff": 3,
-   "out": "夏校课程/学分（以官网为准）",
-   "url": "https://maastrichtsummerschool.nl/",
    "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
    "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
    "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
@@ -22474,60 +22150,6 @@
     "大学",
     "目录",
     "葡萄牙"
-   ],
-   "steps": [
-    "打开项目官网核对 2027 档期/费用/资格",
-    "按官网要求提交申请",
-    "确认录取后安排签证、住宿与保险"
-   ],
-   "docs": [
-    "成绩单/在读证明",
-    "语言成绩（如需）",
-    "护照",
-    "个人陈述/推荐信（部分）"
-   ],
-   "source": "uni_mannheim_summer_directory"
-  },
-  {
-   "id": "sch_58a1de0d21",
-   "n": "Babes-Bloyai University, Cluj-Napoca · Summer Course of Romanian Language",
-   "e": "Summer Course of Romanian Language",
-   "c": "camp",
-   "s": "intl",
-   "loc": "罗马尼亚",
-   "org": "Babes-Bloyai University, Cluj-Napoca",
-   "w": [
-    2,
-    4
-   ],
-   "cost": null,
-   "inc": 0,
-   "fund": "unknown",
-   "fundNote": "目录未统一列费用/资助；以项目页为准",
-   "age": [
-    18,
-    99
-   ],
-   "g": "?",
-   "lang": "英语（以官网为准）",
-   "visa": "视项目/国籍而定",
-   "camp": 1,
-   "dl": "以官网为准",
-   "dlm": 0,
-   "time": "2027 档期，以官网为准",
-   "val": 3,
-   "diff": 3,
-   "out": "夏校课程/学分（以官网为准）",
-   "url": "https://www.facebook.com/Transylvania-International-Summer-Courses-of-Romanian-Language-105311097634565/?notif_id=1642067665293519&notif_t=page_user_activity&ref=notif",
-   "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
-   "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
-   "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
-   "verify": "大学官网目录（曼海姆国际处，2026-12 抓取）",
-   "tags": [
-    "夏校",
-    "大学",
-    "目录",
-    "罗马尼亚"
    ],
    "steps": [
     "打开项目官网核对 2027 档期/费用/资格",
@@ -23785,60 +23407,6 @@
    "source": "uni_mannheim_summer_directory"
   },
   {
-   "id": "sch_fa8879f629",
-   "n": "University of Gothenburg · Summer School for Sustainability",
-   "e": "Summer School for Sustainability",
-   "c": "camp",
-   "s": "intl",
-   "loc": "瑞典",
-   "org": "University of Gothenburg",
-   "w": [
-    2,
-    4
-   ],
-   "cost": null,
-   "inc": 0,
-   "fund": "unknown",
-   "fundNote": "目录未统一列费用/资助；以项目页为准",
-   "age": [
-    18,
-    99
-   ],
-   "g": "?",
-   "lang": "英语（以官网为准）",
-   "visa": "视项目/国籍而定",
-   "camp": 1,
-   "dl": "以官网为准",
-   "dlm": 0,
-   "time": "2027 档期，以官网为准",
-   "val": 3,
-   "diff": 3,
-   "out": "夏校课程/学分（以官网为准）",
-   "url": "https://www.gu.se/en/study-in-gothenburg/exchange-student/summer-school-for-sustainability",
-   "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
-   "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
-   "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
-   "verify": "大学官网目录（曼海姆国际处，2026-12 抓取）",
-   "tags": [
-    "夏校",
-    "大学",
-    "目录",
-    "瑞典"
-   ],
-   "steps": [
-    "打开项目官网核对 2027 档期/费用/资格",
-    "按官网要求提交申请",
-    "确认录取后安排签证、住宿与保险"
-   ],
-   "docs": [
-    "成绩单/在读证明",
-    "语言成绩（如需）",
-    "护照",
-    "个人陈述/推荐信（部分）"
-   ],
-   "source": "uni_mannheim_summer_directory"
-  },
-  {
    "id": "sch_845aba8629",
    "n": "University of Bern · Summer/ Winter Schools",
    "e": "Summer/ Winter Schools",
@@ -24811,60 +24379,6 @@
    "source": "uni_mannheim_summer_directory"
   },
   {
-   "id": "sch_c842ee82c4",
-   "n": "Universidad de San Andrés, Buenos Aires · Summer School",
-   "e": "Summer School",
-   "c": "camp",
-   "s": "intl",
-   "loc": "阿根廷",
-   "org": "Universidad de San Andrés, Buenos Aires",
-   "w": [
-    2,
-    4
-   ],
-   "cost": null,
-   "inc": 0,
-   "fund": "unknown",
-   "fundNote": "目录未统一列费用/资助；以项目页为准",
-   "age": [
-    18,
-    99
-   ],
-   "g": "?",
-   "lang": "英语（以官网为准）",
-   "visa": "视项目/国籍而定",
-   "camp": 1,
-   "dl": "以官网为准",
-   "dlm": 0,
-   "time": "2027 档期，以官网为准",
-   "val": 3,
-   "diff": 3,
-   "out": "夏校课程/学分（以官网为准）",
-   "url": "https://drive.google.com/file/d/1mCHaIEPbFwga3-NeAanHHY3cDbDcTH1P/view",
-   "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
-   "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
-   "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
-   "verify": "大学官网目录（曼海姆国际处，2026-12 抓取）",
-   "tags": [
-    "夏校",
-    "大学",
-    "目录",
-    "阿根廷"
-   ],
-   "steps": [
-    "打开项目官网核对 2027 档期/费用/资格",
-    "按官网要求提交申请",
-    "确认录取后安排签证、住宿与保险"
-   ],
-   "docs": [
-    "成绩单/在读证明",
-    "语言成绩（如需）",
-    "护照",
-    "个人陈述/推荐信（部分）"
-   ],
-   "source": "uni_mannheim_summer_directory"
-  },
-  {
    "id": "sch_4bd6f2fdca",
    "n": "FGV EAESP, São Paulo · Short Course",
    "e": "Short Course",
@@ -24904,60 +24418,6 @@
     "大学",
     "目录",
     "巴西"
-   ],
-   "steps": [
-    "打开项目官网核对 2027 档期/费用/资格",
-    "按官网要求提交申请",
-    "确认录取后安排签证、住宿与保险"
-   ],
-   "docs": [
-    "成绩单/在读证明",
-    "语言成绩（如需）",
-    "护照",
-    "个人陈述/推荐信（部分）"
-   ],
-   "source": "uni_mannheim_summer_directory"
-  },
-  {
-   "id": "sch_97fc58b32f",
-   "n": "Universidad de Chile, Santiago · Postgraduate Summer School",
-   "e": "Postgraduate Summer School",
-   "c": "camp",
-   "s": "intl",
-   "loc": "智利",
-   "org": "Universidad de Chile, Santiago",
-   "w": [
-    2,
-    4
-   ],
-   "cost": null,
-   "inc": 0,
-   "fund": "unknown",
-   "fundNote": "目录未统一列费用/资助；以项目页为准",
-   "age": [
-    18,
-    99
-   ],
-   "g": "?",
-   "lang": "英语（以官网为准）",
-   "visa": "视项目/国籍而定",
-   "camp": 1,
-   "dl": "以官网为准",
-   "dlm": 0,
-   "time": "2027 档期，以官网为准",
-   "val": 3,
-   "diff": 3,
-   "out": "夏校课程/学分（以官网为准）",
-   "url": "http://www.agronomia.uchile.cl/postgrado/magisteres/magister-en-ciencias-agropecuarias/postgraduate-summer-school#;",
-   "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
-   "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
-   "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
-   "verify": "大学官网目录（曼海姆国际处，2026-12 抓取）",
-   "tags": [
-    "夏校",
-    "大学",
-    "目录",
-    "智利"
    ],
    "steps": [
     "打开项目官网核对 2027 档期/费用/资格",
@@ -25435,60 +24895,6 @@
    "diff": 3,
    "out": "夏校课程/学分（以官网为准）",
    "url": "https://www4.fsa.ulaval.ca/en/international/international-summer-business-universities/",
-   "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
-   "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
-   "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
-   "verify": "大学官网目录（曼海姆国际处，2026-12 抓取）",
-   "tags": [
-    "夏校",
-    "大学",
-    "目录",
-    "加拿大"
-   ],
-   "steps": [
-    "打开项目官网核对 2027 档期/费用/资格",
-    "按官网要求提交申请",
-    "确认录取后安排签证、住宿与保险"
-   ],
-   "docs": [
-    "成绩单/在读证明",
-    "语言成绩（如需）",
-    "护照",
-    "个人陈述/推荐信（部分）"
-   ],
-   "source": "uni_mannheim_summer_directory"
-  },
-  {
-   "id": "sch_0cfbca21ba",
-   "n": "University of Victoria · International Summer Institute for Business and Management",
-   "e": "International Summer Institute for Business and Management",
-   "c": "camp",
-   "s": "intl",
-   "loc": "加拿大",
-   "org": "University of Victoria",
-   "w": [
-    2,
-    4
-   ],
-   "cost": null,
-   "inc": 0,
-   "fund": "unknown",
-   "fundNote": "目录未统一列费用/资助；以项目页为准",
-   "age": [
-    18,
-    99
-   ],
-   "g": "?",
-   "lang": "英语（以官网为准）",
-   "visa": "视项目/国籍而定",
-   "camp": 1,
-   "dl": "以官网为准",
-   "dlm": 0,
-   "time": "2027 档期，以官网为准",
-   "val": 3,
-   "diff": 3,
-   "out": "夏校课程/学分（以官网为准）",
-   "url": "http://www.execprograms.uvic.ca/InternationalSummerInstituteBusinessManagement",
    "costNote": "目录未公开统一费用；学费、住宿、机票与资助以项目官网为准",
    "incNote": "目录未列资助；可查项目页 Scholarship/Funding",
    "note": "来自曼海姆大学国际处公开暑期学校目录；费用、资格、截止日以项目官网为准。",
