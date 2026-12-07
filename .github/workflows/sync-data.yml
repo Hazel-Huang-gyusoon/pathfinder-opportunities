@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Download data.json
-        run: curl -L --fail --max-time 60 "https://aka.doubaocdn.com/s/QzyUxkU3zz" -o data.json
+        run: curl -L --fail --max-time 60 "https://aka.doubaocdn.com/s/DN3u2onVVn" -o data.json
       - name: Normalize metadata
         run: |
           python3 - <<'PY'
