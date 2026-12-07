@@ -18,7 +18,7 @@ jobs:
         run: |
           curl -L --fail --max-time 60 "https://aka.doubaocdn.com/s/ZplYv6C3Ls" -o update_from_github.py
           curl -L --fail --max-time 60 "https://aka.doubaocdn.com/s/L6dj3VayyR" -o README.md
-          curl -L --fail --max-time 120 "https://aka.doubaocdn.com/s/ln6YfhBeCD" -o 国际机会地图.html
+          curl -L --fail --max-time 120 "https://aka.doubaocdn.com/s/rfcB4btOWm" -o 国际机会地图.html
       - name: Commit if changed
         run: |
           git config user.name "pathfinder-bot"
