@@ -978,7 +978,7 @@ function libraryView(){
     </div>
   </div>
   ${(S.cat==='camp'||S.campOnly)?`<div class="camp-callout">
-    <div><b>站内已有 ${DATA.filter(x=>x.c==='camp').length} 条营地/夏校</b><span>其中 170+ 条是曼海姆大学国际处公开目录里的大学夏校入口；费用未公开的标为“费用待查”，设预算筛时会自动排除，避免把未知费用当成 0。ACA / Camp America / CCUSA / YMCA 等 ${PLATFORMS.filter(p=>p.cat==='camp').length} 个官方入口还能继续按州/年龄/活动筛。</span></div>
+    <div><b>站内已有 ${DATA.filter(x=>x.c==='camp').length} 条营地/夏校</b><span>其中 179 条是曼海姆大学国际处公开目录的大学夏校入口，962 条是 BestSummerCampJobs 2027 的 18+ 带薪营地岗位；费用未公开的标为“费用待查”，设预算筛时会自动排除，避免把未知费用当成 0。ACA / Camp America / CCUSA / YMCA 等 ${PLATFORMS.filter(p=>p.cat==='camp').length} 个官方入口还能继续按州/年龄/活动筛。</span></div>
     <a class="btn sm" href="#platforms" data-pcat="camp">打开营地库</a>
   </div>`:''}
   <div id="libRows"></div>`;
