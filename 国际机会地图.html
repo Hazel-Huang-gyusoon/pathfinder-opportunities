@@ -551,6 +551,7 @@ const store = {
 };
 const GITHUB_REPO = 'Hazel-Huang-gyusoon/pathfinder-opportunities';
 const GITHUB_RAW = 'https://raw.githubusercontent.com/' + GITHUB_REPO + '/main/data.json';
+const GITHUB_RAW_FALLBACK = 'https://cdn.jsdelivr.net/gh/' + GITHUB_REPO + '@f69b9a6047c656b131f23fd476f905907d6f5065/data.json';
 const GITHUB_SOURCES = [
   {repo:GITHUB_REPO, label:'本站数据仓库', url:'https://github.com/' + GITHUB_REPO},
   {repo:'ogrants/ogrants', label:'Open Grants', url:'https://github.com/ogrants/ogrants'},
@@ -618,6 +619,7 @@ function ageLabel(x){ return x.age[1]>=99 ? x.age[0]+' 岁以上' : x.age[0]+'�
 function costText(x){
   if(x.c==='fund') return x.inc>0 ? '最高 ¥'+fmt(x.inc) : '信息平台';
   if(!hasCost(x)) return '费用待查';
+  if(x.fund==='stipend' && x.c==='camp') return '带薪岗位';
   if(isFree(x)) return '¥0';
   if(x.cost===0 && x.inc>0) return '有资助';
   const n = net(x);
@@ -627,6 +629,7 @@ function costText(x){
 function costSub(x){
   if(x.c==='fund') return x.inc>0 ? '可申资助' : '免费信息';
   if(!hasCost(x)) return '以官网为准';
+  if(x.fund==='stipend' && x.c==='camp') return '申请免费 · 薪资/食宿以营地为准';
   if(isFree(x)) return '零费用';
   if(x.inc>0) return '已抵 ¥'+fmt(Math.min(x.inc,x.cost));
   return '估算自付';
@@ -936,6 +939,7 @@ function libRows(){
       </div>
     </article>`;
   }).join('');
+  bindCommon();
 }
 function libraryView(){
   const chips=(key,opts)=>opts.map(([v,l])=>`<button class="chip ${S[key]===v?'on':''}" data-f="${key}" data-v="${v}">${l}</button>`).join('');
@@ -1019,9 +1023,9 @@ function renderDrawer(){
         <div><div class="k">截止</div><div class="v">${esc(x.dl)} · ${esc(x.time)}</div></div>
       </div>
       <div class="money">
-        <div class="row"><span>费用估算（含常见机票/保险）</span><b>${!hasCost(x)?'待查':(x.cost===0?'¥0':'¥'+fmt(x.cost))}</b></div>
-        <div class="row"><span>${x.fund==='grant'?'最高可申资助':x.fund==='stipend'?'预期收入/津贴':'资助/收入'}</span><b>${x.inc>0?('-¥'+fmt(x.inc)):'—'}</b></div>
-        <div class="row tot"><span>净自付估算</span><span>${n==null?'待查':(isFree(x)?'¥0':'¥'+fmt(n))}</span></div>
+        <div class="row"><span>费用估算（含常见机票/保险）</span><b>${x.fund==='stipend'&&x.c==='camp'?'申请免费':(!hasCost(x)?'待查':(x.cost===0?'¥0':'¥'+fmt(x.cost)))}</b></div>
+        <div class="row"><span>${x.fund==='grant'?'最高可申资助':x.fund==='stipend'?'预期收入/津贴':'资助/收入'}</span><b>${x.inc>0?('-¥'+fmt(x.inc)):(x.fund==='stipend'&&x.c==='camp'?'以营地薪资为准':'—')}</b></div>
+        <div class="row tot"><span>净自付估算</span><span>${n==null?'待查':(isFree(x)?(x.fund==='stipend'&&x.c==='camp'?'¥0（申请费）':'¥0'):'¥'+fmt(n))}</span></div>
         <div class="note" style="margin-top:6px">${esc(x.costNote)}。${esc(x.incNote)}。</div>
       </div>
       <div style="display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px">${fundPill(x)}<span class="pill line">性价比 ${score(x)}</span><span class="pill line">难度 ${x.diff}/5</span><span class="pill line">${x.g==='大一'&&x.age[1]>=19?'大一可申':(x.age[1]<=18?'低龄向 · '+x.age[0]+'—'+x.age[1]+' 岁':x.g+'起')}</span></div>
@@ -1607,10 +1611,18 @@ function bindGithub(){
 async function pullGitHub(){
   S.ghBusy=true; S.ghMsg='正在连接 GitHub…'; renderView();
   try{
-    const r=await fetch(GITHUB_RAW+'?t='+Date.now(),{cache:'no-store'});
-    if(!r.ok) throw new Error('HTTP '+r.status);
-    const j=await r.json();
-    if(!Array.isArray(j.opportunities)||!Array.isArray(j.platforms)) throw new Error('data.json 结构不完整');
+    let j=null, lastErr=null;
+    for(const url of [GITHUB_RAW+'?t='+Date.now(), GITHUB_RAW_FALLBACK+'?t='+Date.now()]){
+      try{
+        const r=await fetch(url,{cache:'no-store'});
+        if(!r.ok) throw new Error('HTTP '+r.status);
+        const cand=await r.json();
+        if(!Array.isArray(cand.opportunities)||!Array.isArray(cand.platforms)) throw new Error('data.json 结构不完整');
+        if(!j || cand.opportunities.length > j.opportunities.length) j=cand;
+        if(cand.opportunities.length >= DATA.length) break;
+      }catch(e){ lastErr=e; }
+    }
+    if(!j) throw lastErr || new Error('无法读取 data.json');
     DATA.length=0; DATA.push(...j.opportunities);
     PLATFORMS.length=0; PLATFORMS.push(...j.platforms);
     REMOTE_META={count:DATA.length,platforms:PLATFORMS.length,generated_at:j.generated_at||new Date().toISOString()};
