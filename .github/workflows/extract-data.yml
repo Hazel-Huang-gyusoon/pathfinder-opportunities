@@ -1,4 +1,4 @@
-# Regenerate data.json from embedded DATA after HTML updates (5,292 entries).
+# Regenerate data.json from embedded DATA after HTML updates (5,315 entries).
 name: Extract data from HTML
 
 on:
@@ -30,7 +30,7 @@ jobs:
           payload = {
               'schema': 1,
               'name': 'Pathfinder 国际机会地图',
-              'description': f'{len(data)} 条机会 + {len(plats)} 个官方平台入口；含费用、年龄、周期、签证、资助与申请路径。',
+              'description': f'{len(data)} 条机会 + {len(plats)} 个官方平台入口；含费用、年龄、周期、签证、资助、招募条件、背景与申请路径。',
               'generated_at': datetime.now(timezone.utc).isoformat(),
               'counts': {
                   'opportunities': len(data),
