@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/extract-data.yml'
+      - '国际机会地图.html'
   workflow_dispatch:
 
 permissions:
