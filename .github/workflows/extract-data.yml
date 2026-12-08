@@ -1,3 +1,4 @@
+# Regenerate data.json from the embedded DATA after HTML updates.
 name: Extract data from HTML
 
 on:
