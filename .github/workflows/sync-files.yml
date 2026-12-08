@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download HTML
         run: |
-          curl -L --fail --retry 3 --retry-delay 2 --retry-all-errors --max-time 180 "https://aka.doubaocdn.com/s/e1vG6zNJCS" -o 国际机会地图.html.gz
+          curl -L --fail --retry 3 --retry-delay 2 --retry-all-errors --max-time 180 "https://aka.doubaocdn.com/s/blbCK0v2in" -o 国际机会地图.html.gz
           gunzip -f 国际机会地图.html.gz
       - name: Commit if changed
         run: |
